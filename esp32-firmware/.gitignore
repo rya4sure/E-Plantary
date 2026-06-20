@@ -1,0 +1,10 @@
+# PlatformIO — build output & cache (jangan di-commit ke git)
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VSCode PlatformIO extension config (boleh di-commit, opsional)
+# .vscode/
+
+# macOS
+.DS_Store
